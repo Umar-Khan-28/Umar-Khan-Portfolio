@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Muhammad Umar Ali Khan — Web &amp; Mobile Developer</title>
+<meta name="description" content="Portfolio of Muhammad Umar Ali Khan, a software engineering student at COMSATS Abbottabad. Explore TechFest, Bharosa and The Pines.">
+<meta name="theme-color" content="#030304">
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="fonts/Inter_700Bold.woff" as="font" type="font/woff" crossorigin>
+<script>
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches && (!location.hash || location.hash==='#home')) {
+  document.documentElement.classList.add('opening')
+  setTimeout(()=>document.documentElement.classList.remove('opening'),12500)
+}
+</script>
+<link rel="stylesheet" href="style.css">
+<script src="terrain.js" defer></script>
+<script src="motion.js" defer></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="crest" viewBox="-2 -2 124 118" fill="currentColor" stroke="none">
+  <polygon data-piece="M" points="33,0 44,0 60,16 76,0 87,0 87,28 76,39 76,16 60,32 44,16 44,39 33,28"/>
+  <polygon data-piece="S" points="0,0 27,27 27,39 10,22 10,28 27,45 27,73 0,46 0,34 17,51 17,45 0,28"/>
+  <polygon data-piece="F" points="120,0 93,27 93,73 103,63 103,45 118,30 118,18 103,33 103,27 120,10"/>
+  <polygon data-piece="R" points="33,45 74,45 86,57 86,64 74,76 82,84 73,93 51,71 51,65 67,65 71,61 67,57 45,57 45,91 33,79"/>
+  <polygon data-piece="U" fill="#c41f3f" points="60,101 73,101 120,54 120,72 78,114 42,114 0,72 0,54 47,101"/>
+</symbol>
+<symbol id="git" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .9a11.3 11.3 0 0 0-3.57 22c.56.1.77-.24.77-.54v-2.1c-3.14.68-3.8-1.32-3.8-1.32-.51-1.31-1.26-1.66-1.26-1.66-1.02-.7.08-.68.08-.68 1.13.08 1.73 1.16 1.73 1.16 1 1.73 2.64 1.23 3.29.94.1-.73.39-1.23.72-1.51-2.51-.29-5.15-1.26-5.15-5.59 0-1.23.44-2.24 1.16-3.03-.12-.28-.5-1.43.11-2.99 0 0 .95-.3 3.12 1.16a10.7 10.7 0 0 1 5.66 0c2.16-1.46 3.11-1.16 3.11-1.16.62 1.56.23 2.71.11 2.99.73.79 1.17 1.8 1.17 3.03 0 4.34-2.65 5.3-5.17 5.58.41.36.77 1.05.77 2.11v3.07c0 .3.21.65.78.54A11.3 11.3 0 0 0 12 .9Z"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.4"/><rect x="14" y="3" width="7" height="7" rx="1.4"/><rect x="3" y="14" width="7" height="7" rx="1.4"/><rect x="14" y="14" width="7" height="7" rx="1.4"/></symbol>
+<symbol id="code" viewBox="0 0 24 24"><path d="m6 7-5 5 5 5m12-10 5 5-5 5M15 3 9 21"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="more" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+<symbol id="cap" viewBox="0 0 24 24"><path d="m1.5 9 10.5-5 10.5 5L12 14zM5 11v5.5c4 3.5 10 3.5 14 0V11M22.5 9v6"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6q-4-3-10-1v13q6-2 10 1 4-3 10-1V5q-6-2-10 1v13"/></symbol>
+</svg>
+<div id="prologue">
+  <canvas aria-hidden="true"></canvas>
+  <button id="jump" type="button">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="10" pathLength="100"/></svg>
+    Skip intro
+  </button>
+</div>
+<a class="skip" href="#work">Skip to projects</a>
+<header>
+  <div class="wrap bar">
+    <a class="mark" href="#home" aria-label="Umar’s portfolio home"><svg aria-hidden="true"><use href="#crest"/></svg></a>
+    <nav id="nav" aria-label="Main">
+      <a aria-current="location" href="#home">Home</a>
+      <a href="#work">Work</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+    </nav>
+    <a class="btn github" href="https://github.com/Umar-Khan-28" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#git"/></svg>GitHub</a>
+    <button id="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+  </div>
+</header>
+<main>
+  <section id="home" aria-label="Introduction">
+    <div class="landscape" aria-hidden="true">
+      <div class="range"><canvas id="ridge"></canvas><canvas id="light"></canvas></div>
+      <canvas id="dust"></canvas>
+    </div>
+    <div class="wrap hero">
+      <div class="intro">
+        <div class="kicker"><svg aria-hidden="true"><use href="#code"/></svg>Web &amp; mobile developer</div>
+        <h1><span>Muhammad</span> <span>Umar Ali Khan</span></h1>
+        <p>Software Engineering Student <span>at COMSATS Abbottabad</span></p>
+        <div class="actions">
+          <a class="btn ruby" href="#work"><svg aria-hidden="true"><use href="#grid"/></svg>View my work</a>
+          <a class="btn" href="#skills">My skills</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="work" class="wrap section">
+    <h2>Selected work</h2>
+    <div class="projects">
+      <button class="project" data-id="techfest" aria-haspopup="dialog">
+        <span class="poster fest" aria-hidden="true"><img src="media/techfest.webp" alt="" loading="lazy"></span>
+        <span class="caption"><span><b>TechFest</b><small>Festival &amp; competition platform</small></span><i><svg aria-hidden="true"><use href="#more"/></svg></i></span>
+      </button>
+      <button class="project" data-id="bharosa" aria-haspopup="dialog">
+        <span class="poster app" aria-hidden="true">
+          <span class="handset"><img src="media/bharosa-categories.webp" alt="" loading="lazy"></span>
+          <span class="handset"><img src="media/bharosa-home.webp" alt="" loading="lazy"></span>
+        </span>
+        <span class="caption"><span><b>Bharosa</b><small>Mobile service marketplace</small></span><i><svg aria-hidden="true"><use href="#more"/></svg></i></span>
+      </button>
+      <button class="project" data-id="pines" aria-haspopup="dialog">
+        <span class="poster pines" aria-hidden="true"><img src="media/pines.jpg" alt="" loading="lazy"></span>
+        <span class="caption"><span><b>The Pines</b><small>Resort management system</small></span><i><svg aria-hidden="true"><use href="#more"/></svg></i></span>
+      </button>
+    </div>
+  </section>
+  <section id="skills" class="wrap section">
+    <div class="skill-heading">
+      <h2>Skills</h2>
+      <div class="filters" role="group" aria-label="Show skills by project">
+        <button data-stack="all" aria-pressed="true">All</button>
+        <button data-stack="techfest" aria-pressed="false">TechFest</button>
+        <button data-stack="bharosa" aria-pressed="false">Bharosa</button>
+        <button data-stack="pines" aria-pressed="false">The Pines</button>
+      </div>
+    </div>
+    <ul class="stack" aria-live="polite" aria-atomic="true"></ul>
+  </section>
+  <section id="education" class="wrap section">
+    <h2>Education</h2>
+    <div class="studies">
+      <article>
+        <div class="study-icon"><svg aria-hidden="true"><use href="#cap"/></svg></div>
+        <div><h3>Software Engineering</h3><p>COMSATS Abbottabad</p></div>
+        <span class="status">In progress</span>
+      </article>
+      <article>
+        <div class="study-icon"><svg aria-hidden="true"><use href="#book"/></svg></div>
+        <div><h3>ADE</h3><p>Allama Iqbal Open University (AIOU)</p></div>
+        <span class="status">In progress</span>
+      </article>
+    </div>
+  </section>
+</main>
+<footer class="wrap">
+  <a href="#home" class="mark" aria-label="back to top"><svg aria-hidden="true"><use href="#crest"/></svg></a>
+  <div><a href="https://github.com/Umar-Khan-28" target="_blank" rel="noopener" aria-label="GitHub"><svg aria-hidden="true"><use href="#git"/></svg></a><a href="#home">Back to top</a></div>
+</footer>
+<dialog aria-labelledby="project-name">
+  <div class="topline">
+    <h2 id="project-name"></h2>
+    <button id="close" aria-label="Close project"><svg aria-hidden="true"><use href="#cross"/></svg></button>
+  </div>
+  <div id="detail"></div>
+  <div class="viewer-actions">
+    <div class="views" role="group" aria-label="Select screen"></div>
+    <button id="next">Next project</button>
+  </div>
+  <div class="info">
+    <p></p>
+    <div class="project-links"></div>
+  </div>
+</dialog>
+</body>
+</html>
